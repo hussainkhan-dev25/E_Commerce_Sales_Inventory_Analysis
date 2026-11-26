@@ -1,0 +1,51 @@
+order_id,order_date,region,product_name,quantity
+ORD004448,2025-07-01,North,Grocery Item 179,1
+ORD014672,2025-07-01,South,Electronics Item 11,4
+ORD017976,2025-07-01,North,Toys Item 151,1
+ORD018842,2025-07-01,North,Home & Kitchen Item 26,2
+ORD028165,2025-07-01,South,Electronics Item 19,2
+ORD029219,2025-07-01,North,Grocery Item 195,4
+ORD031909,2025-07-01,East,Home & Kitchen Item 47,1
+ORD032049,2025-07-01,North,Books Item 138,1
+ORD038677,2025-07-01,Central,Home & Kitchen Item 46,4
+ORD040983,2025-07-01,South,Home & Kitchen Item 34,1
+ORD004507,2025-07-02,North,Sports Item 118,1
+ORD004899,2025-07-02,North,Home & Kitchen Item 30,2
+ORD006378,2025-07-02,West,Clothing Item 70,1
+ORD013709,2025-07-02,North,Beauty Item 95,1
+ORD026576,2025-07-02,North,Beauty Item 77,2
+ORD027007,2025-07-02,South,Toys Item 169,2
+ORD037578,2025-07-02,East,Clothing Item 56,2
+ORD000656,2025-07-03,North,Sports Item 118,1
+ORD000792,2025-07-03,Central,Electronics Item 10,3
+ORD002920,2025-07-03,North,Sports Item 118,2
+ORD003053,2025-07-03,West,Sports Item 106,1
+ORD003179,2025-07-03,West,Electronics Item 8,3
+ORD009675,2025-07-03,West,Grocery Item 189,3
+ORD015980,2025-07-03,East,Grocery Item 199,1
+ORD017713,2025-07-03,South,Toys Item 156,1
+ORD018105,2025-07-03,South,Books Item 138,5
+ORD023539,2025-07-03,Central,Home & Kitchen Item 48,2
+ORD027489,2025-07-03,South,Beauty Item 85,1
+ORD039394,2025-07-03,South,Grocery Item 188,1
+ORD040888,2025-07-03,West,Beauty Item 95,3
+ORD042477,2025-07-03,North,Toys Item 151,5
+ORD001753,2025-07-04,North,Sports Item 115,1
+ORD005950,2025-07-04,East,Sports Item 116,1
+ORD017047,2025-07-04,West,Electronics Item 6,1
+ORD017304,2025-07-04,Central,Sports Item 108,3
+ORD017770,2025-07-04,East,Clothing Item 57,1
+ORD017771,2025-07-04,South,Books Item 136,1
+ORD032920,2025-07-04,North,Beauty Item 78,1
+ORD011173,2025-07-05,North,Electronics Item 3,3
+ORD013798,2025-07-05,South,Beauty Item 78,2
+ORD015313,2025-07-05,North,Grocery Item 181,4
+ORD017993,2025-07-05,North,Grocery Item 190,1
+ORD021916,2025-07-05,South,Beauty Item 76,1
+ORD026440,2025-07-05,North,Sports Item 125,4
+ORD033794,2025-07-05,Central,Clothing Item 73,1
+ORD011192,2025-07-06,East,Electronics Item 11,2
+ORD016199,2025-07-06,West,Grocery Item 186,2
+ORD017438,2025-07-06,Central,Sports Item 108,3
+ORD028851,2025-07-06,North,Electronics Item 6,1
+ORD036297,2025-07-06,West,Books Item 146,1

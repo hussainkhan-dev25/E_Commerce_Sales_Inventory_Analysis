@@ -1,0 +1,21 @@
+product_id,product_name,supplier,lead_time_days,stock_on_hand,reorder_level
+P0170,Toys Item 170,Evergreen Imports,5,1,3
+P0114,Sports Item 114,Apex Traders,7,2,7
+P0119,Sports Item 119,Bluestar Supply,10,2,6
+P0054,Clothing Item 54,Evergreen Imports,5,3,7
+P0167,Toys Item 167,Delta Distributors,10,3,8
+P0049,Home & Kitchen Item 49,Delta Distributors,5,5,14
+P0028,Home & Kitchen Item 28,Bluestar Supply,14,7,19
+P0038,Home & Kitchen Item 38,Bluestar Supply,10,7,19
+P0030,Home & Kitchen Item 30,Evergreen Imports,3,8,22
+P0006,Electronics Item 6,Apex Traders,7,9,24
+P0149,Books Item 149,Cityline Wholesale,5,9,24
+P0004,Electronics Item 4,Delta Distributors,7,10,25
+P0035,Home & Kitchen Item 35,Bluestar Supply,7,11,29
+P0005,Electronics Item 5,Apex Traders,3,15,37
+P0191,Grocery Item 191,Bluestar Supply,10,15,38
+P0079,Beauty Item 79,Apex Traders,10,21,53
+P0064,Clothing Item 64,Apex Traders,14,23,59
+P0104,Sports Item 104,Evergreen Imports,14,27,67
+P0069,Clothing Item 69,Apex Traders,14,29,72
+P0097,Beauty Item 97,Evergreen Imports,5,30,77

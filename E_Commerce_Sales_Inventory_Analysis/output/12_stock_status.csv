@@ -1,0 +1,201 @@
+product_id,product_name,category,stock_on_hand,reorder_level,units_sold
+P0001,Electronics Item 1,Electronics,46,33,391
+P0002,Electronics Item 2,Electronics,117,32,369
+P0003,Electronics Item 3,Electronics,41,17,192
+P0004,Electronics Item 4,Electronics,10,25,288
+P0005,Electronics Item 5,Electronics,15,37,431
+P0006,Electronics Item 6,Electronics,9,24,278
+P0007,Electronics Item 7,Electronics,148,61,713
+P0008,Electronics Item 8,Electronics,369,102,1183
+P0009,Electronics Item 9,Electronics,77,32,380
+P0010,Electronics Item 10,Electronics,74,31,353
+P0011,Electronics Item 11,Electronics,193,80,929
+P0012,Electronics Item 12,Electronics,46,33,384
+P0013,Electronics Item 13,Electronics,46,33,382
+P0014,Electronics Item 14,Electronics,566,80,940
+P0015,Electronics Item 15,Electronics,25,3,39
+P0016,Electronics Item 16,Electronics,70,29,340
+P0017,Electronics Item 17,Electronics,155,64,759
+P0018,Electronics Item 18,Electronics,137,19,227
+P0019,Electronics Item 19,Electronics,43,18,203
+P0020,Electronics Item 20,Electronics,176,25,288
+P0021,Electronics Item 21,Electronics,16,11,131
+P0022,Electronics Item 22,Electronics,41,17,197
+P0023,Electronics Item 23,Electronics,24,6,78
+P0024,Electronics Item 24,Electronics,51,36,422
+P0025,Electronics Item 25,Electronics,123,51,594
+P0026,Home & Kitchen Item 26,Home & Kitchen,79,33,373
+P0027,Home & Kitchen Item 27,Home & Kitchen,21,8,104
+P0028,Home & Kitchen Item 28,Home & Kitchen,7,19,222
+P0029,Home & Kitchen Item 29,Home & Kitchen,120,50,588
+P0030,Home & Kitchen Item 30,Home & Kitchen,8,22,253
+P0031,Home & Kitchen Item 31,Home & Kitchen,24,17,198
+P0032,Home & Kitchen Item 32,Home & Kitchen,416,59,698
+P0033,Home & Kitchen Item 33,Home & Kitchen,36,26,311
+P0034,Home & Kitchen Item 34,Home & Kitchen,262,72,841
+P0035,Home & Kitchen Item 35,Home & Kitchen,11,29,331
+P0036,Home & Kitchen Item 36,Home & Kitchen,21,9,103
+P0037,Home & Kitchen Item 37,Home & Kitchen,142,39,454
+P0038,Home & Kitchen Item 38,Home & Kitchen,7,19,220
+P0039,Home & Kitchen Item 39,Home & Kitchen,153,64,737
+P0040,Home & Kitchen Item 40,Home & Kitchen,236,98,1140
+P0041,Home & Kitchen Item 41,Home & Kitchen,80,57,669
+P0042,Home & Kitchen Item 42,Home & Kitchen,59,8,94
+P0043,Home & Kitchen Item 43,Home & Kitchen,91,65,751
+P0044,Home & Kitchen Item 44,Home & Kitchen,91,38,447
+P0045,Home & Kitchen Item 45,Home & Kitchen,27,11,131
+P0046,Home & Kitchen Item 46,Home & Kitchen,57,16,186
+P0047,Home & Kitchen Item 47,Home & Kitchen,27,11,128
+P0048,Home & Kitchen Item 48,Home & Kitchen,234,65,748
+P0049,Home & Kitchen Item 49,Home & Kitchen,5,14,166
+P0050,Home & Kitchen Item 50,Home & Kitchen,151,21,249
+P0051,Clothing Item 51,Clothing,27,19,223
+P0052,Clothing Item 52,Clothing,7,5,62
+P0053,Clothing Item 53,Clothing,61,25,297
+P0054,Clothing Item 54,Clothing,3,7,90
+P0055,Clothing Item 55,Clothing,51,37,428
+P0056,Clothing Item 56,Clothing,195,81,951
+P0057,Clothing Item 57,Clothing,124,51,594
+P0058,Clothing Item 58,Clothing,118,32,382
+P0059,Clothing Item 59,Clothing,39,27,314
+P0060,Clothing Item 60,Clothing,12,3,41
+P0061,Clothing Item 61,Clothing,97,40,473
+P0062,Clothing Item 62,Clothing,273,39,439
+P0063,Clothing Item 63,Clothing,477,68,786
+P0064,Clothing Item 64,Clothing,23,59,699
+P0065,Clothing Item 65,Clothing,32,23,267
+P0066,Clothing Item 66,Clothing,85,35,408
+P0067,Clothing Item 67,Clothing,17,4,55
+P0068,Clothing Item 68,Clothing,96,40,470
+P0069,Clothing Item 69,Clothing,29,72,829
+P0070,Clothing Item 70,Clothing,457,65,758
+P0071,Clothing Item 71,Clothing,48,34,402
+P0072,Clothing Item 72,Clothing,202,56,640
+P0073,Clothing Item 73,Clothing,157,65,764
+P0074,Clothing Item 74,Clothing,21,15,181
+P0075,Clothing Item 75,Clothing,66,47,552
+P0076,Beauty Item 76,Beauty,206,29,333
+P0077,Beauty Item 77,Beauty,87,36,413
+P0078,Beauty Item 78,Beauty,201,56,651
+P0079,Beauty Item 79,Beauty,21,53,604
+P0080,Beauty Item 80,Beauty,50,21,239
+P0081,Beauty Item 81,Beauty,162,67,779
+P0082,Beauty Item 82,Beauty,119,49,572
+P0083,Beauty Item 83,Beauty,2,1,13
+P0084,Beauty Item 84,Beauty,49,35,406
+P0085,Beauty Item 85,Beauty,163,68,784
+P0086,Beauty Item 86,Beauty,125,34,399
+P0087,Beauty Item 87,Beauty,155,43,500
+P0088,Beauty Item 88,Beauty,32,23,273
+P0089,Beauty Item 89,Beauty,60,25,290
+P0090,Beauty Item 90,Beauty,130,54,634
+P0091,Beauty Item 91,Beauty,19,8,94
+P0092,Beauty Item 92,Beauty,24,17,202
+P0093,Beauty Item 93,Beauty,43,31,367
+P0094,Beauty Item 94,Beauty,90,37,438
+P0095,Beauty Item 95,Beauty,256,71,826
+P0096,Beauty Item 96,Beauty,54,7,94
+P0097,Beauty Item 97,Beauty,30,77,882
+P0098,Beauty Item 98,Beauty,89,24,292
+P0099,Beauty Item 99,Beauty,50,35,420
+P0100,Beauty Item 100,Beauty,224,32,362
+P0101,Sports Item 101,Sports,72,51,603
+P0102,Sports Item 102,Sports,37,26,299
+P0103,Sports Item 103,Sports,81,22,248
+P0104,Sports Item 104,Sports,27,67,788
+P0105,Sports Item 105,Sports,23,9,118
+P0106,Sports Item 106,Sports,283,40,466
+P0107,Sports Item 107,Sports,14,6,65
+P0108,Sports Item 108,Sports,182,75,862
+P0109,Sports Item 109,Sports,52,21,248
+P0110,Sports Item 110,Sports,38,15,174
+P0111,Sports Item 111,Sports,97,69,798
+P0112,Sports Item 112,Sports,50,21,229
+P0113,Sports Item 113,Sports,70,19,228
+P0114,Sports Item 114,Sports,2,7,78
+P0115,Sports Item 115,Sports,77,21,232
+P0116,Sports Item 116,Sports,84,35,408
+P0117,Sports Item 117,Sports,171,24,288
+P0118,Sports Item 118,Sports,83,59,670
+P0119,Sports Item 119,Sports,2,6,73
+P0120,Sports Item 120,Sports,64,26,308
+P0121,Sports Item 121,Sports,16,6,77
+P0122,Sports Item 122,Sports,323,134,1575
+P0123,Sports Item 123,Sports,133,37,434
+P0124,Sports Item 124,Sports,161,44,510
+P0125,Sports Item 125,Sports,81,33,390
+P0126,Books Item 126,Books,36,26,293
+P0127,Books Item 127,Books,164,45,521
+P0128,Books Item 128,Books,7,3,37
+P0129,Books Item 129,Books,22,9,108
+P0130,Books Item 130,Books,68,9,115
+P0131,Books Item 131,Books,61,25,304
+P0132,Books Item 132,Books,105,15,165
+P0133,Books Item 133,Books,42,17,196
+P0134,Books Item 134,Books,35,25,296
+P0135,Books Item 135,Books,18,13,154
+P0136,Books Item 136,Books,287,41,476
+P0137,Books Item 137,Books,63,45,517
+P0138,Books Item 138,Books,362,100,1150
+P0139,Books Item 139,Books,96,40,462
+P0140,Books Item 140,Books,55,22,256
+P0141,Books Item 141,Books,160,44,492
+P0142,Books Item 142,Books,28,20,239
+P0143,Books Item 143,Books,64,17,209
+P0144,Books Item 144,Books,141,39,460
+P0145,Books Item 145,Books,145,40,458
+P0146,Books Item 146,Books,455,65,746
+P0147,Books Item 147,Books,60,43,491
+P0148,Books Item 148,Books,12,5,61
+P0149,Books Item 149,Books,9,24,271
+P0150,Books Item 150,Books,285,40,472
+P0151,Toys Item 151,Toys,97,69,812
+P0152,Toys Item 152,Toys,77,11,124
+P0153,Toys Item 153,Toys,72,30,348
+P0154,Toys Item 154,Toys,71,29,344
+P0155,Toys Item 155,Toys,52,37,441
+P0156,Toys Item 156,Toys,218,31,360
+P0157,Toys Item 157,Toys,47,33,387
+P0158,Toys Item 158,Toys,36,5,59
+P0159,Toys Item 159,Toys,149,62,728
+P0160,Toys Item 160,Toys,1,0,10
+P0161,Toys Item 161,Toys,266,73,854
+P0162,Toys Item 162,Toys,42,17,209
+P0163,Toys Item 163,Toys,52,37,436
+P0164,Toys Item 164,Toys,72,20,231
+P0165,Toys Item 165,Toys,204,56,660
+P0166,Toys Item 166,Toys,34,14,162
+P0167,Toys Item 167,Toys,3,8,100
+P0168,Toys Item 168,Toys,120,50,589
+P0169,Toys Item 169,Toys,20,5,60
+P0170,Toys Item 170,Toys,1,3,37
+P0171,Toys Item 171,Toys,145,60,706
+P0172,Toys Item 172,Toys,69,29,335
+P0173,Toys Item 173,Toys,34,24,282
+P0174,Toys Item 174,Toys,21,3,36
+P0175,Toys Item 175,Toys,27,11,129
+P0176,Grocery Item 176,Grocery,273,39,447
+P0177,Grocery Item 177,Grocery,91,25,299
+P0178,Grocery Item 178,Grocery,73,52,617
+P0179,Grocery Item 179,Grocery,14,10,126
+P0180,Grocery Item 180,Grocery,51,7,82
+P0181,Grocery Item 181,Grocery,105,75,840
+P0182,Grocery Item 182,Grocery,113,47,544
+P0183,Grocery Item 183,Grocery,69,19,223
+P0184,Grocery Item 184,Grocery,648,92,1061
+P0185,Grocery Item 185,Grocery,79,22,257
+P0186,Grocery Item 186,Grocery,33,14,166
+P0187,Grocery Item 187,Grocery,161,67,766
+P0188,Grocery Item 188,Grocery,222,31,360
+P0189,Grocery Item 189,Grocery,50,36,415
+P0190,Grocery Item 190,Grocery,179,49,564
+P0191,Grocery Item 191,Grocery,15,38,449
+P0192,Grocery Item 192,Grocery,35,14,172
+P0193,Grocery Item 193,Grocery,42,17,207
+P0194,Grocery Item 194,Grocery,36,5,59
+P0195,Grocery Item 195,Grocery,71,29,340
+P0196,Grocery Item 196,Grocery,19,13,154
+P0197,Grocery Item 197,Grocery,195,54,633
+P0198,Grocery Item 198,Grocery,124,17,206
+P0199,Grocery Item 199,Grocery,78,56,656
+P0200,Grocery Item 200,Grocery,99,27,316

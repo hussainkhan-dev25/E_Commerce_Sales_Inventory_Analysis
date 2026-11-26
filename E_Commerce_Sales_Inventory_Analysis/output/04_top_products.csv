@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,revenue
+P0014,Electronics Item 14,Electronics,940,281022.4
+P0008,Electronics Item 8,Electronics,1183,238469.14
+P0017,Electronics Item 17,Electronics,759,212679.39
+P0025,Electronics Item 25,Electronics,594,209396.88
+P0011,Electronics Item 11,Electronics,929,186487.46
+P0024,Electronics Item 24,Electronics,422,161406.56
+P0010,Electronics Item 10,Electronics,353,135004.85
+P0005,Electronics Item 5,Electronics,431,121554.93
+P0111,Sports Item 111,Sports,798,113284.08
+P0002,Electronics Item 2,Electronics,369,110866.05

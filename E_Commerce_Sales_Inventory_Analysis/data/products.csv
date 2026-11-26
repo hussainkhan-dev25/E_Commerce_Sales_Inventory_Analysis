@@ -1,0 +1,201 @@
+product_id,product_name,category,unit_price,unit_cost,supplier,lead_time_days
+P0001,Electronics Item 1,Electronics,67.47,50.26,Delta Distributors,10
+P0002,Electronics Item 2,Electronics,300.45,238.71,Apex Traders,5
+P0003,Electronics Item 3,Electronics,65.94,40.69,Evergreen Imports,3
+P0004,Electronics Item 4,Electronics,329.35,212.51,Delta Distributors,7
+P0005,Electronics Item 5,Electronics,282.03,204.05,Apex Traders,3
+P0006,Electronics Item 6,Electronics,134.53,99.24,Apex Traders,7
+P0007,Electronics Item 7,Electronics,122.91,84.45,Evergreen Imports,5
+P0008,Electronics Item 8,Electronics,201.58,130.25,Delta Distributors,3
+P0009,Electronics Item 9,Electronics,109.61,63.04,Evergreen Imports,14
+P0010,Electronics Item 10,Electronics,382.45,243.69,Bluestar Supply,10
+P0011,Electronics Item 11,Electronics,200.74,158.48,Evergreen Imports,3
+P0012,Electronics Item 12,Electronics,139.38,92.44,Delta Distributors,10
+P0013,Electronics Item 13,Electronics,276.66,177.78,Evergreen Imports,10
+P0014,Electronics Item 14,Electronics,298.96,195.3,Bluestar Supply,5
+P0015,Electronics Item 15,Electronics,306.8,201.14,Cityline Wholesale,7
+P0016,Electronics Item 16,Electronics,268.38,182.69,Cityline Wholesale,3
+P0017,Electronics Item 17,Electronics,280.21,184.9,Bluestar Supply,14
+P0018,Electronics Item 18,Electronics,286.47,210.32,Evergreen Imports,14
+P0019,Electronics Item 19,Electronics,59.13,37.09,Evergreen Imports,10
+P0020,Electronics Item 20,Electronics,124.64,98.62,Delta Distributors,7
+P0021,Electronics Item 21,Electronics,278.22,211.35,Evergreen Imports,3
+P0022,Electronics Item 22,Electronics,74.42,55.79,Evergreen Imports,10
+P0023,Electronics Item 23,Electronics,163.67,103.29,Evergreen Imports,14
+P0024,Electronics Item 24,Electronics,382.48,235.03,Apex Traders,14
+P0025,Electronics Item 25,Electronics,352.52,234.37,Apex Traders,7
+P0026,Home & Kitchen Item 26,Home & Kitchen,95.6,73.79,Bluestar Supply,7
+P0027,Home & Kitchen Item 27,Home & Kitchen,113.3,63.47,Evergreen Imports,5
+P0028,Home & Kitchen Item 28,Home & Kitchen,35.64,21.17,Bluestar Supply,14
+P0029,Home & Kitchen Item 29,Home & Kitchen,82.46,46.78,Apex Traders,5
+P0030,Home & Kitchen Item 30,Home & Kitchen,62.17,48.86,Evergreen Imports,3
+P0031,Home & Kitchen Item 31,Home & Kitchen,14.57,10.77,Evergreen Imports,14
+P0032,Home & Kitchen Item 32,Home & Kitchen,29.63,19.2,Cityline Wholesale,5
+P0033,Home & Kitchen Item 33,Home & Kitchen,33.42,25.18,Cityline Wholesale,14
+P0034,Home & Kitchen Item 34,Home & Kitchen,113.6,66.12,Apex Traders,5
+P0035,Home & Kitchen Item 35,Home & Kitchen,97.79,67.09,Bluestar Supply,7
+P0036,Home & Kitchen Item 36,Home & Kitchen,85.22,57.27,Cityline Wholesale,5
+P0037,Home & Kitchen Item 37,Home & Kitchen,67.49,45.35,Bluestar Supply,3
+P0038,Home & Kitchen Item 38,Home & Kitchen,118.29,83.5,Bluestar Supply,10
+P0039,Home & Kitchen Item 39,Home & Kitchen,89.12,67.85,Cityline Wholesale,7
+P0040,Home & Kitchen Item 40,Home & Kitchen,83.15,62.53,Evergreen Imports,3
+P0041,Home & Kitchen Item 41,Home & Kitchen,28.12,15.72,Evergreen Imports,10
+P0042,Home & Kitchen Item 42,Home & Kitchen,68.13,51.47,Bluestar Supply,3
+P0043,Home & Kitchen Item 43,Home & Kitchen,17.0,9.99,Apex Traders,14
+P0044,Home & Kitchen Item 44,Home & Kitchen,67.72,49.04,Apex Traders,10
+P0045,Home & Kitchen Item 45,Home & Kitchen,33.67,18.62,Delta Distributors,7
+P0046,Home & Kitchen Item 46,Home & Kitchen,14.29,11.35,Evergreen Imports,10
+P0047,Home & Kitchen Item 47,Home & Kitchen,17.89,11.36,Cityline Wholesale,14
+P0048,Home & Kitchen Item 48,Home & Kitchen,21.81,16.2,Cityline Wholesale,7
+P0049,Home & Kitchen Item 49,Home & Kitchen,105.99,58.93,Delta Distributors,5
+P0050,Home & Kitchen Item 50,Home & Kitchen,23.27,18.1,Bluestar Supply,7
+P0051,Clothing Item 51,Clothing,63.15,35.86,Evergreen Imports,10
+P0052,Clothing Item 52,Clothing,51.19,30.69,Evergreen Imports,10
+P0053,Clothing Item 53,Clothing,49.8,35.97,Cityline Wholesale,3
+P0054,Clothing Item 54,Clothing,71.15,46.12,Evergreen Imports,5
+P0055,Clothing Item 55,Clothing,83.33,63.08,Cityline Wholesale,14
+P0056,Clothing Item 56,Clothing,38.3,23.29,Delta Distributors,5
+P0057,Clothing Item 57,Clothing,30.66,20.71,Bluestar Supply,7
+P0058,Clothing Item 58,Clothing,8.15,4.84,Apex Traders,7
+P0059,Clothing Item 59,Clothing,27.86,15.37,Cityline Wholesale,14
+P0060,Clothing Item 60,Clothing,79.73,51.56,Delta Distributors,3
+P0061,Clothing Item 61,Clothing,87.82,69.28,Bluestar Supply,14
+P0062,Clothing Item 62,Clothing,57.96,34.03,Cityline Wholesale,5
+P0063,Clothing Item 63,Clothing,70.41,42.04,Evergreen Imports,3
+P0064,Clothing Item 64,Clothing,28.2,19.71,Apex Traders,14
+P0065,Clothing Item 65,Clothing,81.44,54.2,Delta Distributors,14
+P0066,Clothing Item 66,Clothing,29.44,21.73,Delta Distributors,7
+P0067,Clothing Item 67,Clothing,32.91,22.06,Apex Traders,14
+P0068,Clothing Item 68,Clothing,11.12,7.7,Delta Distributors,5
+P0069,Clothing Item 69,Clothing,38.61,27.8,Apex Traders,14
+P0070,Clothing Item 70,Clothing,16.15,11.49,Apex Traders,7
+P0071,Clothing Item 71,Clothing,69.83,47.88,Apex Traders,5
+P0072,Clothing Item 72,Clothing,12.69,8.75,Evergreen Imports,7
+P0073,Clothing Item 73,Clothing,10.89,8.04,Evergreen Imports,5
+P0074,Clothing Item 74,Clothing,81.32,56.89,Cityline Wholesale,7
+P0075,Clothing Item 75,Clothing,17.49,9.85,Evergreen Imports,14
+P0076,Beauty Item 76,Beauty,24.88,19.14,Bluestar Supply,14
+P0077,Beauty Item 77,Beauty,53.89,38.32,Delta Distributors,10
+P0078,Beauty Item 78,Beauty,28.26,20.01,Evergreen Imports,10
+P0079,Beauty Item 79,Beauty,21.39,16.57,Apex Traders,10
+P0080,Beauty Item 80,Beauty,27.75,21.72,Bluestar Supply,10
+P0081,Beauty Item 81,Beauty,42.06,30.68,Evergreen Imports,10
+P0082,Beauty Item 82,Beauty,19.57,15.08,Cityline Wholesale,3
+P0083,Beauty Item 83,Beauty,20.19,15.36,Apex Traders,14
+P0084,Beauty Item 84,Beauty,7.59,5.97,Evergreen Imports,14
+P0085,Beauty Item 85,Beauty,32.96,19.11,Bluestar Supply,3
+P0086,Beauty Item 86,Beauty,46.97,36.85,Apex Traders,7
+P0087,Beauty Item 87,Beauty,5.31,4.25,Cityline Wholesale,3
+P0088,Beauty Item 88,Beauty,26.42,18.09,Evergreen Imports,5
+P0089,Beauty Item 89,Beauty,33.4,22.0,Apex Traders,14
+P0090,Beauty Item 90,Beauty,46.27,26.71,Delta Distributors,3
+P0091,Beauty Item 91,Beauty,54.02,31.55,Evergreen Imports,7
+P0092,Beauty Item 92,Beauty,23.69,15.78,Cityline Wholesale,7
+P0093,Beauty Item 93,Beauty,27.07,16.65,Apex Traders,3
+P0094,Beauty Item 94,Beauty,42.53,27.88,Delta Distributors,3
+P0095,Beauty Item 95,Beauty,34.17,24.64,Evergreen Imports,3
+P0096,Beauty Item 96,Beauty,33.84,18.94,Apex Traders,14
+P0097,Beauty Item 97,Beauty,28.02,19.34,Evergreen Imports,5
+P0098,Beauty Item 98,Beauty,47.65,31.89,Bluestar Supply,7
+P0099,Beauty Item 99,Beauty,31.74,22.67,Bluestar Supply,14
+P0100,Beauty Item 100,Beauty,51.13,39.8,Cityline Wholesale,7
+P0101,Sports Item 101,Sports,132.79,89.98,Apex Traders,3
+P0102,Sports Item 102,Sports,84.19,62.99,Bluestar Supply,5
+P0103,Sports Item 103,Sports,23.28,18.36,Apex Traders,14
+P0104,Sports Item 104,Sports,60.34,45.26,Evergreen Imports,14
+P0105,Sports Item 105,Sports,75.44,50.8,Bluestar Supply,3
+P0106,Sports Item 106,Sports,34.88,23.89,Evergreen Imports,7
+P0107,Sports Item 107,Sports,63.15,42.0,Evergreen Imports,3
+P0108,Sports Item 108,Sports,15.58,10.41,Delta Distributors,10
+P0109,Sports Item 109,Sports,75.72,59.23,Bluestar Supply,7
+P0110,Sports Item 110,Sports,149.85,84.79,Bluestar Supply,3
+P0111,Sports Item 111,Sports,141.96,81.54,Cityline Wholesale,7
+P0112,Sports Item 112,Sports,148.34,99.46,Evergreen Imports,5
+P0113,Sports Item 113,Sports,113.52,84.63,Cityline Wholesale,10
+P0114,Sports Item 114,Sports,88.16,53.81,Apex Traders,7
+P0115,Sports Item 115,Sports,123.95,83.18,Evergreen Imports,14
+P0116,Sports Item 116,Sports,26.7,18.83,Cityline Wholesale,3
+P0117,Sports Item 117,Sports,69.14,46.74,Apex Traders,3
+P0118,Sports Item 118,Sports,144.09,103.02,Evergreen Imports,10
+P0119,Sports Item 119,Sports,123.75,90.93,Bluestar Supply,10
+P0120,Sports Item 120,Sports,149.76,88.71,Cityline Wholesale,14
+P0121,Sports Item 121,Sports,139.39,108.56,Evergreen Imports,5
+P0122,Sports Item 122,Sports,45.4,26.3,Bluestar Supply,7
+P0123,Sports Item 123,Sports,51.61,32.52,Apex Traders,10
+P0124,Sports Item 124,Sports,116.58,70.53,Apex Traders,14
+P0125,Sports Item 125,Sports,119.26,72.6,Evergreen Imports,14
+P0126,Books Item 126,Books,5.83,4.41,Bluestar Supply,10
+P0127,Books Item 127,Books,26.07,14.99,Apex Traders,10
+P0128,Books Item 128,Books,20.8,13.45,Apex Traders,3
+P0129,Books Item 129,Books,5.69,4.46,Cityline Wholesale,3
+P0130,Books Item 130,Books,8.34,5.24,Cityline Wholesale,14
+P0131,Books Item 131,Books,24.4,18.47,Apex Traders,7
+P0132,Books Item 132,Books,17.11,10.98,Delta Distributors,3
+P0133,Books Item 133,Books,5.93,3.61,Cityline Wholesale,10
+P0134,Books Item 134,Books,22.16,12.63,Cityline Wholesale,14
+P0135,Books Item 135,Books,24.23,14.83,Evergreen Imports,5
+P0136,Books Item 136,Books,5.58,3.8,Bluestar Supply,14
+P0137,Books Item 137,Books,7.06,5.29,Evergreen Imports,10
+P0138,Books Item 138,Books,16.13,9.97,Apex Traders,5
+P0139,Books Item 139,Books,22.86,15.52,Apex Traders,10
+P0140,Books Item 140,Books,19.69,15.7,Bluestar Supply,5
+P0141,Books Item 141,Books,16.87,11.94,Evergreen Imports,5
+P0142,Books Item 142,Books,29.08,19.52,Bluestar Supply,10
+P0143,Books Item 143,Books,27.47,15.22,Cityline Wholesale,5
+P0144,Books Item 144,Books,19.57,13.81,Cityline Wholesale,3
+P0145,Books Item 145,Books,12.24,7.82,Bluestar Supply,14
+P0146,Books Item 146,Books,19.19,15.03,Evergreen Imports,5
+P0147,Books Item 147,Books,11.85,6.52,Bluestar Supply,7
+P0148,Books Item 148,Books,4.25,3.38,Delta Distributors,10
+P0149,Books Item 149,Books,17.96,12.65,Cityline Wholesale,5
+P0150,Books Item 150,Books,28.09,18.73,Apex Traders,10
+P0151,Toys Item 151,Toys,21.51,14.64,Cityline Wholesale,14
+P0152,Toys Item 152,Toys,7.94,5.1,Evergreen Imports,10
+P0153,Toys Item 153,Toys,23.73,18.17,Apex Traders,7
+P0154,Toys Item 154,Toys,34.82,26.54,Bluestar Supply,3
+P0155,Toys Item 155,Toys,31.38,24.54,Bluestar Supply,7
+P0156,Toys Item 156,Toys,6.99,4.08,Apex Traders,14
+P0157,Toys Item 157,Toys,37.8,23.37,Apex Traders,14
+P0158,Toys Item 158,Toys,13.93,8.61,Apex Traders,7
+P0159,Toys Item 159,Toys,14.22,10.38,Delta Distributors,5
+P0160,Toys Item 160,Toys,56.88,32.04,Evergreen Imports,3
+P0161,Toys Item 161,Toys,17.44,12.51,Cityline Wholesale,3
+P0162,Toys Item 162,Toys,13.23,9.14,Cityline Wholesale,3
+P0163,Toys Item 163,Toys,30.54,22.18,Bluestar Supply,5
+P0164,Toys Item 164,Toys,15.93,11.57,Apex Traders,5
+P0165,Toys Item 165,Toys,62.4,36.37,Delta Distributors,7
+P0166,Toys Item 166,Toys,51.8,39.27,Apex Traders,3
+P0167,Toys Item 167,Toys,57.99,36.6,Delta Distributors,10
+P0168,Toys Item 168,Toys,56.76,32.76,Delta Distributors,3
+P0169,Toys Item 169,Toys,8.2,5.74,Apex Traders,5
+P0170,Toys Item 170,Toys,32.99,20.04,Evergreen Imports,5
+P0171,Toys Item 171,Toys,32.84,25.39,Cityline Wholesale,3
+P0172,Toys Item 172,Toys,16.5,9.14,Cityline Wholesale,10
+P0173,Toys Item 173,Toys,28.74,17.91,Bluestar Supply,5
+P0174,Toys Item 174,Toys,36.94,22.69,Bluestar Supply,14
+P0175,Toys Item 175,Toys,10.74,8.52,Cityline Wholesale,5
+P0176,Grocery Item 176,Grocery,13.31,9.29,Cityline Wholesale,3
+P0177,Grocery Item 177,Grocery,23.9,16.92,Apex Traders,10
+P0178,Grocery Item 178,Grocery,21.13,11.79,Delta Distributors,7
+P0179,Grocery Item 179,Grocery,17.56,10.34,Cityline Wholesale,5
+P0180,Grocery Item 180,Grocery,8.2,4.61,Cityline Wholesale,3
+P0181,Grocery Item 181,Grocery,10.96,6.18,Bluestar Supply,5
+P0182,Grocery Item 182,Grocery,24.63,15.28,Delta Distributors,7
+P0183,Grocery Item 183,Grocery,7.83,4.98,Apex Traders,10
+P0184,Grocery Item 184,Grocery,16.24,10.01,Apex Traders,10
+P0185,Grocery Item 185,Grocery,24.5,18.25,Evergreen Imports,14
+P0186,Grocery Item 186,Grocery,6.19,4.64,Cityline Wholesale,14
+P0187,Grocery Item 187,Grocery,11.43,7.92,Bluestar Supply,5
+P0188,Grocery Item 188,Grocery,18.03,10.65,Apex Traders,10
+P0189,Grocery Item 189,Grocery,3.33,1.93,Delta Distributors,3
+P0190,Grocery Item 190,Grocery,4.96,2.94,Delta Distributors,10
+P0191,Grocery Item 191,Grocery,13.77,9.34,Bluestar Supply,10
+P0192,Grocery Item 192,Grocery,9.03,5.74,Evergreen Imports,10
+P0193,Grocery Item 193,Grocery,5.48,3.88,Evergreen Imports,14
+P0194,Grocery Item 194,Grocery,6.9,4.7,Bluestar Supply,14
+P0195,Grocery Item 195,Grocery,20.63,13.78,Bluestar Supply,14
+P0196,Grocery Item 196,Grocery,11.08,8.27,Apex Traders,7
+P0197,Grocery Item 197,Grocery,18.08,14.07,Bluestar Supply,14
+P0198,Grocery Item 198,Grocery,3.36,2.58,Evergreen Imports,14
+P0199,Grocery Item 199,Grocery,13.71,10.33,Cityline Wholesale,14
+P0200,Grocery Item 200,Grocery,10.81,6.08,Bluestar Supply,14

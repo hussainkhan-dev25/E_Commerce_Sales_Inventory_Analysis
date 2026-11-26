@@ -1,0 +1,31 @@
+product_id,product_name,stock_on_hand,average_monthly_units,months_of_stock
+P0015,Electronics Item 15,25,6.5,3.8
+P0042,Home & Kitchen Item 42,59,15.7,3.8
+P0132,Books Item 132,105,27.5,3.8
+P0020,Electronics Item 20,176,48.0,3.7
+P0062,Clothing Item 62,273,73.2,3.7
+P0076,Beauty Item 76,206,55.5,3.7
+P0100,Beauty Item 100,224,60.3,3.7
+P0146,Books Item 146,455,124.3,3.7
+P0152,Toys Item 152,77,20.7,3.7
+P0158,Toys Item 158,36,9.8,3.7
+P0176,Grocery Item 176,273,74.5,3.7
+P0180,Grocery Item 180,51,13.7,3.7
+P0184,Grocery Item 184,648,176.8,3.7
+P0188,Grocery Item 188,222,60.0,3.7
+P0194,Grocery Item 194,36,9.8,3.7
+P0014,Electronics Item 14,566,156.7,3.6
+P0018,Electronics Item 18,137,37.8,3.6
+P0032,Home & Kitchen Item 32,416,116.3,3.6
+P0050,Home & Kitchen Item 50,151,41.5,3.6
+P0063,Clothing Item 63,477,131.0,3.6
+P0070,Clothing Item 70,457,126.3,3.6
+P0106,Sports Item 106,283,77.7,3.6
+P0117,Sports Item 117,171,48.0,3.6
+P0136,Books Item 136,287,79.3,3.6
+P0150,Books Item 150,285,78.7,3.6
+P0156,Toys Item 156,218,60.0,3.6
+P0198,Grocery Item 198,124,34.3,3.6
+P0130,Books Item 130,68,19.2,3.5
+P0174,Toys Item 174,21,6.0,3.5
+P0096,Beauty Item 96,54,15.7,3.4

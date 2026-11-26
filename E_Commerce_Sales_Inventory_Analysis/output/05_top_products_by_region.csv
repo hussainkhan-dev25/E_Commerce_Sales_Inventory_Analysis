@@ -1,0 +1,41 @@
+region,category,revenue
+Central,Electronics,240018.9
+Central,Sports,81685.27
+Central,Home & Kitchen,60070.29
+Central,Clothing,48443.0
+Central,Beauty,39082.52
+Central,Toys,23262.87
+Central,Grocery,14830.84
+Central,Books,13994.28
+East,Electronics,473796.53
+East,Sports,175735.81
+East,Home & Kitchen,128461.22
+East,Clothing,81962.59
+East,Beauty,69856.84
+East,Toys,49595.15
+East,Books,31340.2
+East,Grocery,27393.54
+North,Electronics,531784.99
+North,Sports,179422.48
+North,Home & Kitchen,128432.97
+North,Clothing,99938.87
+North,Beauty,73498.53
+North,Toys,52667.1
+North,Books,33616.16
+North,Grocery,30965.25
+South,Electronics,620715.98
+South,Sports,223347.77
+South,Home & Kitchen,159227.3
+South,Clothing,111494.37
+South,Beauty,90898.26
+South,Toys,59855.76
+South,Books,39477.6
+South,Grocery,34163.96
+West,Electronics,530373.94
+West,Sports,187797.78
+West,Home & Kitchen,148473.88
+West,Clothing,98008.17
+West,Beauty,76226.6
+West,Toys,60737.82
+West,Books,35475.5
+West,Grocery,32540.1
